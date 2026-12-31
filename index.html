@@ -1,56 +1,89 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0c0c0c">
-<meta name="description" content="Hussein Ali — Economics, Mathematics and Sociology undergraduate at Tharaka University, building foundations in programming, data analytics and quantitative research.">
-<meta property="og:type" content="website"><meta property="og:title" content="Hussein Ali — Economics × Mathematics × Data"><meta property="og:description" content="Exploring economic questions through mathematics, programming and evidence."><meta property="og:url" content="https://kinyanjuali.github.io/">
-<title>Hussein Ali — Economics × Mathematics × Data</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0c0c0c;--ink:#e5e9e6;--muted:#a0a6a1;--line:#383d39;--acid:#c8f36a;--paper:#f0f1ec;--dark:#111411;--mono:"IBM Plex Mono",monospace;--display:"Kanit",sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--display);overflow-x:hidden;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--acid);outline-offset:5px}.wrap{width:min(1440px,calc(100% - 64px));margin-inline:auto}.mono,.index,.meta{font-family:var(--mono);text-transform:uppercase;letter-spacing:.09em}.skip{position:absolute;top:-60px;left:16px;z-index:100;background:var(--acid);color:#101510;padding:10px 14px}.skip:focus{top:12px}
-header{position:absolute;inset:0 0 auto;z-index:30}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1rem;font-weight:700;letter-spacing:.02em}.brand span{color:var(--acid)}.navlinks{display:flex;gap:clamp(18px,3vw,46px);align-items:center}.navlinks a{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:#c1c7c1;transition:color .2s}.navlinks a:hover{color:var(--acid)}.menu{display:none;border:1px solid var(--line);background:transparent;color:var(--ink);font: .72rem var(--mono);padding:10px 13px}
-.hero{min-height: min(900px,100svh);min-height:max(680px, min(900px,100svh));display:flex;flex-direction:column;justify-content:space-between;position:relative;isolation:isolate;padding-top:110px;padding-bottom:32px;border-bottom:1px solid var(--line);overflow:hidden}.hero:before{content:"";position:absolute;z-index:-1;width:min(65vw,780px);aspect-ratio:1;right:-3%;top:45%;transform:translateY(-50%);border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(200,243,106,.13),rgba(82,101,62,.09) 35%,transparent 69%)}.hero:after{content:"";position:absolute;z-index:-1;width:min(47vw,560px);aspect-ratio:1;right:5%;top:47%;transform:translateY(-50%);border:1px solid rgba(200,243,106,.25);border-radius:50%;box-shadow:0 0 0 38px rgba(200,243,106,.025),0 0 0 88px rgba(200,243,106,.018)}
-.eyebrow{font: .72rem var(--mono);color:var(--acid);text-transform:uppercase;letter-spacing:.13em}.hero-title{font-size:clamp(5.5rem,15.4vw,14.5rem);line-height:.78;letter-spacing:-.055em;text-transform:uppercase;font-weight:900;margin:clamp(42px,8vh,100px) 0 0;max-width:100%;overflow-wrap:normal}.hero-title span{display:block;color:transparent;-webkit-text-stroke:1.5px #dce3dc;padding-bottom:.08em}.hero-foot{display:flex;justify-content:space-between;align-items:end;gap:2rem;position:relative;z-index:2}.tagline{max-width:340px;font-size:clamp(1rem,1.7vw,1.35rem);font-weight:300;line-height:1.35;text-transform:uppercase;margin:0}.tagline strong{font-weight:500;color:var(--acid)}.cta{display:inline-flex;align-items:center;gap:28px;border:1px solid #899087;border-radius:99px;padding:14px 21px;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;transition:.2s}.cta:hover{background:var(--acid);border-color:var(--acid);color:#111}.cta b{font-size:1.2rem;font-weight:400}
-.ticker{border-bottom:1px solid var(--line);overflow:hidden;padding:19px 0}.ticker-track{display:flex;width:max-content;gap:38px;animation:marquee 38s linear infinite}.ticker span{font-size:clamp(1.1rem,2vw,1.8rem);font-weight:500;text-transform:uppercase;color:#aeb5ad;white-space:nowrap}.ticker i{font-style:normal;color:var(--acid);padding-left:35px}@keyframes marquee{to{transform:translateX(-50%)}}
-section.content{padding:clamp(90px,12vw,170px) 0}.section-head{display:flex;justify-content:space-between;align-items:start;gap:30px;margin-bottom:clamp(42px,6vw,82px)}.index{font-size:.7rem;color:var(--acid);margin-bottom:16px}h2{font-size:clamp(3.5rem,9vw,8.7rem);line-height:.82;letter-spacing:-.06em;text-transform:uppercase;margin:0;font-weight:800}.section-note{max-width:290px;color:var(--muted);line-height:1.55;margin:0;font-size:1rem}.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:8vw;align-items:end}.statement{font-size:clamp(1.8rem,3.7vw,3.8rem);line-height:1.1;letter-spacing:-.035em;font-weight:400}.statement em{font-style:normal;color:var(--acid)}.about-copy{max-width:530px;color:var(--muted);font-size:1.04rem;line-height:1.85}.about-copy p{margin:0 0 1rem}.about-copy strong{color:var(--ink);font-weight:500}
-.focus{background:var(--paper);color:#111510;padding:clamp(90px,11vw,150px) 0;border-radius:32px 32px 0 0}.focus .index{color:#577b20}.focus .section-note{color:#586057}.focus-list{border-top:1px solid #c3c8bf}.focus-row{display:grid;grid-template-columns:110px minmax(200px,.8fr) 1.2fr;gap:30px;padding:32px 0;border-bottom:1px solid #c3c8bf;align-items:start}.focus-no{font-size:clamp(3rem,6vw,5.7rem);font-weight:800;line-height:.8;letter-spacing:-.06em;color:#64852b}.focus-row h3{font-size:clamp(1.25rem,2.4vw,2.25rem);line-height:1;text-transform:uppercase;margin:0;font-weight:600}.focus-row p{color:#596158;line-height:1.65;max-width:560px;margin:0;font-size:1rem}
-.projects{padding-top:clamp(90px,12vw,170px)}.project-intro{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:60px}.project-intro p{max-width:350px;color:var(--muted);line-height:1.6;margin:0}.project-list{display:grid;gap:16px}.project{border:1px solid #4a514a;border-radius:22px;display:grid;grid-template-columns:115px minmax(0,1fr) auto;align-items:center;gap:30px;padding:clamp(24px,4vw,55px);background:linear-gradient(125deg,#171b17,#101210 75%);transition:border-color .2s,transform .2s}.project:hover{border-color:var(--acid);transform:translateY(-2px)}.project-num{font-size:clamp(3.5rem,7vw,6.8rem);font-weight:800;line-height:.8;letter-spacing:-.07em;color:var(--acid)}.project .meta{font-size:.65rem;color:var(--acid);margin-bottom:12px}.project h3{font-size:clamp(1.5rem,2.7vw,2.6rem);text-transform:uppercase;line-height:1;margin:0 0 10px}.project p{max-width:610px;color:var(--muted);line-height:1.6;margin:0;font-size:.96rem}.project-link{white-space:nowrap;align-self:end;border-bottom:1px solid var(--acid);padding-bottom:5px;font: .68rem var(--mono);text-transform:uppercase;letter-spacing:.08em}.project-link:hover{color:var(--acid)}
-.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;border:1px solid var(--line);background:var(--line);margin-top:50px}.tool{background:var(--bg);padding:26px;min-height:175px}.tool h3{font-size:1.1rem;text-transform:uppercase;margin:0 0 18px}.tool p{font: .72rem/2 var(--mono);color:var(--muted);margin:0}
-.contact{padding:clamp(90px,12vw,160px) 0;border-top:1px solid var(--line)}.contact-inner{display:flex;justify-content:space-between;align-items:end;gap:40px}.contact h2{font-size:clamp(4rem,10vw,9.5rem)}.contact h2 span{color:var(--acid)}.contact-side{max-width:300px}.contact-side p{color:var(--muted);line-height:1.65}.contact-links{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.contact-links a{border:1px solid var(--line);border-radius:99px;padding:10px 14px;font: .68rem var(--mono);text-transform:uppercase}.contact-links a:hover{border-color:var(--acid);color:var(--acid)}footer{border-top:1px solid var(--line);padding:22px 0 30px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font: .65rem var(--mono);text-transform:uppercase}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
-@media(max-width:760px){.wrap{width:calc(100% - 38px)}.nav{height:70px}.menu{display:block}.navlinks{display:none;position:absolute;top:62px;left:19px;right:19px;background:#171a17;border:1px solid var(--line);padding:13px;border-radius:12px;flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:12px}.hero{min-height:690px;padding-top:105px}.hero:before{width:110vw;right:-35%;top:48%}.hero:after{width:80vw;right:-7%;top:48%}.hero-title{font-size:clamp(5.2rem,17vw,8.7rem);line-height:.82;letter-spacing:-.05em;margin-top:13vh}.hero-foot{align-items:start;flex-direction:column;gap:20px}.section-head,.project-intro{display:block}.section-note,.project-intro p{margin-top:24px}.about-grid{grid-template-columns:1fr;gap:30px}.focus-row{grid-template-columns:58px 1fr;gap:14px;padding:25px 0}.focus-row p{grid-column:2}.project{grid-template-columns:58px minmax(0,1fr);gap:15px;padding:23px 18px}.project-link{grid-column:2;justify-self:start;margin-top:8px}.tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tool{padding:19px;min-height:145px}.contact-inner{display:block}.contact-side{margin-top:35px}}
-@media(max-width:420px){.hero-title{font-size:17.3vw;letter-spacing:-.045em}.hero{min-height:650px}.project{grid-template-columns:44px minmax(0,1fr)}.project-num{font-size:3.4rem}.tool-grid{grid-template-columns:1fr}.tool{min-height:0}.focus-row{grid-template-columns:42px 1fr}.focus-no{font-size:3rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker-track{animation:none}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Hussein Ali's portfolio of Python, SQL, C and data learning projects, and interests in economics and mathematics.">
+  <meta property="og:title" content="Hussein Ali | Portfolio">
+  <meta property="og:description" content="Economics, mathematics and data. Explore Hussein's programming projects and learning journey.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kinyanjuali.github.io/">
+  <title>Hussein Ali | Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+  <script src="site.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="#home">HUSSEIN<span>.</span>ALI</a><button class="menu" id="menu" type="button" aria-controls="navlinks" aria-expanded="false">MENU +</button><div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#focus">Focus</a><a href="#projects">Repositories</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a></div></nav></header>
-<main id="main">
-<section class="hero wrap" id="home"><div><div class="eyebrow">Economics / Mathematics / Data · Kenya</div><h1 class="hero-title">Hussein<span>Ali.</span></h1></div><div class="hero-foot"><p class="tagline">Learning to turn <strong>questions into evidence</strong> through economics, mathematics and code.</p><a class="cta" href="#projects">Explore my work <b>↘</b></a></div></section>
-<div class="ticker" aria-label="Areas of interest"><div class="ticker-track"><span>Economic reasoning<i>✳</i></span><span>Mathematical thinking<i>✳</i></span><span>Python &amp; SQL<i>✳</i></span><span>Data analysis<i>✳</i></span><span>Quantitative research<i>✳</i></span><span>Economic reasoning<i>✳</i></span><span>Mathematical thinking<i>✳</i></span><span>Python &amp; SQL<i>✳</i></span><span>Data analysis<i>✳</i></span><span>Quantitative research<i>✳</i></span></div></div>
-<section class="content wrap" id="about"><div class="section-head reveal"><div><div class="index">01 / WHO I AM</div><h2>About<br>me.</h2></div><p class="section-note">An undergraduate interested in how economic systems work, how mathematics helps explain them, and what data can reveal.</p></div><div class="about-grid"><div class="statement reveal">I’m drawn to the space where <em>economics, mathematics and computation</em> meet.</div><div class="about-copy reveal"><p>I’m Hussein Ali, pursuing a Bachelor of Arts in <strong>Economics, Mathematics and Sociology</strong> at Tharaka University.</p><p>Alongside university, I’m developing practical foundations in Python, SQL and data analysis through structured study and programming exercises. I also maintain C programming projects as part of my broader computing foundation.</p><p>My long-term direction is data science and quantitative research: applying careful reasoning, sound methods and real data to investigate meaningful questions. This portfolio documents that process as it develops.</p></div></div></section>
-<section class="focus" id="focus"><div class="wrap"><div class="section-head reveal"><div><div class="index">02 / CURRENT DIRECTION</div><h2>Areas of<br>focus.</h2></div><p class="section-note">The subjects and capabilities I am deliberately developing. This is a learning direction, not a list of professional services.</p></div><div class="focus-list">
-<div class="focus-row reveal"><span class="focus-no">01</span><h3>Programming<br>foundations</h3><p>Practising Python and C, strengthening programming logic and learning to work with files, automation and maintainable code.</p></div>
-<div class="focus-row reveal"><span class="focus-no">02</span><h3>Data &amp;<br>databases</h3><p>Learning SQL and PostgreSQL, with a developing focus on querying, data preparation and exploratory analysis.</p></div>
-<div class="focus-row reveal"><span class="focus-no">03</span><h3>Quantitative<br>methods</h3><p>Connecting university mathematics, statistics and economics to methods used to interpret real-world data.</p></div>
-<div class="focus-row reveal"><span class="focus-no">04</span><h3>Economic<br>research</h3><p>Working toward independent projects that investigate Kenyan and wider economic questions using credible datasets.</p></div>
-</div></div></section>
-<section class="content projects wrap" id="projects"><div class="project-intro reveal"><div><div class="index">03 / SELECTED REPOSITORIES</div><h2>Learning<br>in public.</h2></div><p>These repositories document practical learning and exercises. They are not presented as finished commercial products or advanced data science projects.</p></div><div class="project-list">
-<article class="project reveal"><span class="project-num">01</span><div><div class="meta">C / Security concepts · Learning project</div><h3>SecureVault CLI</h3><p>A small command-line authentication simulation exploring credential checks and limiting repeated failed attempts. An educational exercise, not production-grade security software.</p></div><a class="project-link" href="https://github.com/KinyanjuiAli/securevault-cli" target="_blank" rel="noopener noreferrer">View source ↗</a></article>
-<article class="project reveal"><span class="project-num">02</span><div><div class="meta">SQL / PostgreSQL · Learning track</div><h3>SQL Data Analytics</h3><p>A growing workspace for SQL and PostgreSQL study, intended for exercises, notes and practical database analysis as the learning progresses.</p></div><a class="project-link" href="https://github.com/KinyanjuiAli/SQL_Data_Analytics" target="_blank" rel="noopener noreferrer">View source ↗</a></article>
-<article class="project reveal"><span class="project-num">03</span><div><div class="meta">Python / Data · Learning track</div><h3>Python Coding</h3><p>A structured record of Python study, from programming fundamentals and automation toward data analysis and web data extraction.</p></div><a class="project-link" href="https://github.com/KinyanjuiAli/Python_Coding" target="_blank" rel="noopener noreferrer">View source ↗</a></article>
-<article class="project reveal"><span class="project-num">04</span><div><div class="meta">C / Problem solving · Exercises</div><h3>C Projects</h3><p>Foundational programming exercises covering control flow, functions, loops and numerical problem-solving in C.</p></div><a class="project-link" href="https://github.com/KinyanjuiAli/C-Projects" target="_blank" rel="noopener noreferrer">View source ↗</a></article>
-</div></section>
-<section class="content wrap" id="toolkit"><div class="section-head reveal"><div><div class="index">04 / TOOLS &amp; STUDY</div><h2>The<br>toolkit.</h2></div><p class="section-note">A transparent snapshot of tools I have worked with and subjects I am continuing to study. No proficiency claims implied.</p></div><div class="tool-grid reveal"><div class="tool"><h3>Programming</h3><p>PYTHON<br>C<br>BASH</p></div><div class="tool"><h3>Data &amp; SQL</h3><p>SQL<br>POSTGRESQL<br>PANDAS / NUMPY — LEARNING</p></div><div class="tool"><h3>Workflow</h3><p>GIT &amp; GITHUB<br>LINUX / UBUNTU<br>JUPYTER · PGADMIN</p></div><div class="tool"><h3>Academic</h3><p>ECONOMICS<br>MATHEMATICS<br>STATISTICS · ECONOMETRICS</p></div></div></section>
-<section class="contact" id="contact"><div class="wrap contact-inner"><div class="reveal"><div class="index">05 / GET IN TOUCH</div><h2>Let’s make<br><span>ideas matter.</span></h2></div><div class="contact-side reveal"><p>Open to thoughtful conversations about economics, data, programming and opportunities to learn through practical work.</p><div class="contact-links"><a href="mailto:husseinkinyashali@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/hussein-ali-698534313" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/KinyanjuiAli" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></div></section>
-</main>
-<footer class="wrap"><span>© <span id="year"></span> Hussein Ali</span><span>HTML / CSS / JavaScript · GitHub Pages</span><span>Kenya</span></footer>
-<script>
-(()=>{const menu=document.getElementById('menu'),links=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'CLOSE −':'MENU +';links.classList.toggle('open',open)});links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='MENU +'}});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='MENU +';menu.focus()}});document.getElementById('year').textContent=new Date().getFullYear();if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el))}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));})();
-</script>
-</body></html>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="#home" data-section="home" class="active"><span class="nav-dot"></span>Home</a>
+      <a href="#projects" data-section="projects"><span class="nav-dot"></span>Projects</a>
+      <a href="#contact" data-section="contact"><span class="nav-dot"></span>Contact</a>
+    </nav>
+  </header>
+  <main id="main" class="container">
+    <section id="home" class="home">
+      <div class="intro">
+        <p class="greeting">Hi, I’m Hussein Ali</p>
+        <div class="intro-title">
+          <h1>Economics<br>&amp; Data</h1>
+          <p>Exploring how <span class="shimmer">mathematics</span> and programming can turn economic questions into useful evidence.</p>
+        </div>
+        <div class="socials" aria-label="Social links">
+          <a href="https://github.com/KinyanjuiAli" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.69c-2.78.61-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.84.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.35 4.69-4.58 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></a>
+          <a href="https://www.linkedin.com/in/hussein-ali-698534313" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.3 3.5a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2ZM3.5 9h3.6v11.5H3.5ZM9.4 9h3.4v1.6h.1c.5-.9 1.6-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.5v6.3h-3.6v-5.6c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1v5.7H9.4Z"/></svg></a>
+          <a href="mailto:husseinkinyashali@gmail.com" aria-label="Email Hussein"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+        </div>
+      </div>
+      <div class="glitch-frame" aria-hidden="true"><canvas id="glitch"></canvas><span class="frame-label">HA / 01</span></div>
+    </section>
+    <section class="technologies" aria-label="Tools and areas of study">
+      <div class="tech-track">
+        <div class="tech-set">
+          <span><b>Py</b> Python</span><span><b>SQL</b> PostgreSQL</span><span><b>C</b> C language</span><span><b>⑂</b> Git</span><span><b>▣</b> Linux</span><span><b>∑</b> Mathematics</span><span><b>ƒ</b> Economics</span>
+        </div>
+        <div class="tech-set" aria-hidden="true">
+          <span><b>Py</b> Python</span><span><b>SQL</b> PostgreSQL</span><span><b>C</b> C language</span><span><b>⑂</b> Git</span><span><b>▣</b> Linux</span><span><b>∑</b> Mathematics</span><span><b>ƒ</b> Economics</span>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="about section">
+      <div>
+        <p class="kicker">01 / About</p>
+        <h2>What I study</h2>
+        <p>I’m pursuing a Bachelor of Arts in Economics, Mathematics and Sociology at Tharaka University. I’m building practical skills in Python, SQL and data analysis, with a long-term interest in data science and quantitative research.</p>
+      </div>
+      <div class="study-list">
+        <details open><summary>Programming <span>+</span></summary><p>Python, C and Bash fundamentals, including automation and problem solving.</p></details>
+        <details><summary>Data &amp; databases <span>+</span></summary><p>SQL and PostgreSQL queries, data preparation, and introductory work with pandas and NumPy.</p></details>
+        <details><summary>Quantitative study <span>+</span></summary><p>Economics, mathematics, statistics and econometrics as foundations for interpreting data.</p></details>
+      </div>
+    </section>
+    <section id="projects" class="section projects">
+      <p class="kicker">02 / GitHub repositories</p>
+      <h2>Projects</h2>
+      <p class="section-description">A selection of repositories documenting my programming and data learning.</p>
+      <div id="project-grid" class="project-grid"></div>
+      <noscript><p>Explore the repositories on <a href="https://github.com/KinyanjuiAli?tab=repositories">GitHub</a>.</p></noscript>
+      <a class="more-link" href="https://github.com/KinyanjuiAli?tab=repositories" target="_blank" rel="noopener noreferrer">More projects on GitHub <span>↗</span></a>
+    </section>
+    <section id="contact" class="section contact">
+      <p class="kicker">03 / Contact</p>
+      <h2>Let’s talk</h2>
+      <div class="contact-grid">
+        <div><p>Have a question or an opportunity to collaborate? You can reach me by email or connect on LinkedIn.</p><p class="location">Location <strong>Kenya</strong></p></div>
+        <div class="contact-links">
+          <a href="mailto:husseinkinyashali@gmail.com">Email Hussein <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/hussein-ali-698534313" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+          <a href="https://github.com/KinyanjuiAli" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="container"><span>© <span id="year">2026</span> Hussein Ali</span><span>Design adapted from Dark Minimal by Andres Hernandez</span></footer>
+</body>
+</html>

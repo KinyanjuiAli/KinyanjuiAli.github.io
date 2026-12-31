@@ -1,45 +1,25 @@
-# Hussein Ali — Personal Portfolio
+# Hussein Ali — Portfolio
 
-A lightweight personal portfolio introducing my academic background, learning interests, selected programming repositories and contact links.
+A responsive, dependency-free portfolio inspired by the Dark Minimal template. The site presents Hussein's academic interests and GitHub learning repositories.
 
-**Live website:** https://kinyanjuali.github.io/
+## Preview locally
 
-## Built with
-
-- Semantic HTML
-- CSS (responsive layout, light/dark themes)
-- Vanilla JavaScript
-- GitHub Pages
-
-## Site sections
-
-- **About** — Economics, Mathematics and Sociology at Tharaka University.
-- **Repositories & projects** — links to selected C, Python and SQL repositories.
-- **Skills & tools** — a transparent overview of tools and areas currently being developed.
-- **Learning direction** — the path toward applied analytics and quantitative work.
-- **Contact** — email, LinkedIn and GitHub.
-
-## Local preview
-
-Clone the repository and open `index.html` in a browser:
+Open `index.html` in a browser, or run:
 
 ```bash
-git clone https://github.com/KinyanjuiAli/KinyanjuiAli.github.io.git
-cd KinyanjuiAli.github.io
+python3 -m http.server 8000
 ```
 
-No build step or package installation is required.
+Then visit http://localhost:8000.
 
-## Deployment
+## Add projects
 
-The site is designed for GitHub Pages. With Pages configured to deploy from the `main` branch and repository root, changes pushed to `main` are published at the live website.
+Edit `projects.js` to feature a repository immediately. Each entry needs a display name, exact GitHub repository name, category and artwork type (`python`, `sql`, `terminal` or `code`). The site also discovers up to eight additional public, non-fork, non-archived repositories from the GitHub API. If the API is unavailable, the featured list still works. Private repositories are never fetched. To disable discovery, remove the `discover();` call at the end of `site.js`.
 
-## Notes
+## Publish
 
-This portfolio is a work in progress. Project descriptions distinguish learning repositories from completed analytical projects, and listed tools should not be interpreted as claims of professional proficiency.
+Push changes to the `main` branch of `KinyanjuiAli/KinyanjuiAli.github.io`. GitHub Pages serves the repository root at https://kinyanjuali.github.io/. No build step or package installation is required.
 
-## Contact
+## Credits
 
-- Email: husseinkinyashali@gmail.com
-- LinkedIn: https://www.linkedin.com/in/hussein-ali-698534313
-- GitHub: https://github.com/KinyanjuiAli
+Design adapted from Dark Minimal by Andres Hernandez / ThemeWagon. The template's MIT license is in `licenses/dark-minimal.txt`. Montserrat is distributed under the SIL Open Font License.
